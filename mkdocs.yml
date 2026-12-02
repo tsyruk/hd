@@ -1,0 +1,109 @@
+site_name: Help Desk Toolkit
+site_description: Personal IT help desk reference for Tier 1 and Tier 2 support - troubleshooting, commands, networking, accounts, and documentation.
+site_url: https://tsyruk.github.io/helpdesk-toolkit/
+repo_url: https://github.com/tsyruk/helpdesk-toolkit
+repo_name: tsyruk/helpdesk-toolkit
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - toc.follow
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - Troubleshooting:
+      - troubleshooting/index.md
+      - No Internet: troubleshooting/no-internet.md
+      - Slow Computer: troubleshooting/slow-computer.md
+      - Frozen Apps and Crashes: troubleshooting/app-crashes.md
+      - Blue Screen: troubleshooting/blue-screen.md
+      - Will Not Boot: troubleshooting/wont-boot.md
+      - Printer Problems: troubleshooting/printer.md
+      - Email and Outlook: troubleshooting/email-outlook.md
+      - Teams, Audio and Video: troubleshooting/teams-audio-video.md
+      - VPN and Remote Access: troubleshooting/vpn-remote-access.md
+      - Windows Update: troubleshooting/windows-update.md
+      - Shared Drives: troubleshooting/shared-drives.md
+      - Software Install: troubleshooting/software-install.md
+      - Malware and Phishing: troubleshooting/malware-phishing.md
+  - Customer Communication:
+      - customer-communication/index.md
+      - Question Bank: customer-communication/question-bank.md
+      - Scripts and Responses: customer-communication/scripts.md
+  - Command Library:
+      - command-library/index.md
+      - CMD: command-library/cmd.md
+      - PowerShell: command-library/powershell.md
+      - Run Commands: command-library/run-commands.md
+      - Tier 2 Toolbox: command-library/tier2-toolbox.md
+  - Networking:
+      - networking/index.md
+      - DNS: networking/dns.md
+      - DHCP: networking/dhcp.md
+      - Connectivity: networking/connectivity.md
+      - Wi-Fi: networking/wifi.md
+  - Windows and Apple:
+      - os-support/index.md
+      - Windows OS: os-support/windows-system.md
+      - Windows Software: os-support/windows-software.md
+      - Windows Hardware: os-support/windows-hardware.md
+      - macOS: os-support/apple-macos.md
+      - Apple Hardware and iOS: os-support/apple-hardware-ios.md
+  - Account Management:
+      - account-management/index.md
+      - Passwords and Lockouts: account-management/passwords-lockouts.md
+      - Active Directory: account-management/active-directory.md
+      - Permissions: account-management/permissions.md
+      - MFA and Microsoft 365: account-management/mfa-m365.md
+      - Onboarding and Offboarding: account-management/onboarding-offboarding.md
+  - Ticket Documentation:
+      - ticket-documentation/index.md
+      - Templates: ticket-documentation/templates.md
+      - Examples: ticket-documentation/examples.md
+      - Escalation: ticket-documentation/escalation.md
+  - Quick Reference:
+      - quick-reference/index.md
+      - Shortcuts: quick-reference/shortcuts.md
+      - Admin Tools: quick-reference/admin-tools.md
+      - Event IDs and Error Codes: quick-reference/event-ids-error-codes.md
+      - Ports and Subnets: quick-reference/ports-subnets.md
+  - About: about.md
