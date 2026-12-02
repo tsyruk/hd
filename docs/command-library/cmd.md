@@ -22,7 +22,7 @@
 | `netstat -ano \| findstr :443` | Who is using a port | Last column is the PID |
 | `arp -a` | IP to MAC table | Spot duplicates or odd entries |
 | `route print` | See routing | Check for the `0.0.0.0` default route |
-| `getmac` | Get MAC address | For DHCP reservations or NAC |
+| `getmac /v` | Get MAC address | For DHCP reservations or NAC |
 | `nbtstat -n` | NetBIOS names | Legacy name troubleshooting |
 | `netsh winsock reset` | Network stack is broken | Restart afterwards |
 | `netsh int ip reset` | Reset TCP/IP | Restart afterwards |
